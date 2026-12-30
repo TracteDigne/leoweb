@@ -15,3 +15,7 @@ Kopia av allergiguidenleonor.se som en enkel statisk webbplats, gjord med Leonor
 - Lägg in Swish-numret när Leonor har bekräftat det.
 - Lägg till Facebook-länken (adressen gick inte att läsa från den gamla sidan).
 - Ta bort `noindex` i `index.html` när sidan ska publiceras.
+
+## Vid ändringar
+
+Ändra numret efter `stil.css?v=` i `index.html` varje gång `stil.css` ändras, så att besökare inte får gamla stilar.
