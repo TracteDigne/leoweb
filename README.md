@@ -4,11 +4,13 @@ Kopia av allergiguidenleonor.se som en enkel statisk webbplats, gjord med Leonor
 
 - `index.html`: hela sidan
 - `stil.css`: färger, typsnitt och layout
+- `typsnitt/`: typsnitten (DM Serif Display och Poppins), laddas inte från Google
 - `bilder/`: bilder
 
 ## Kvar att göra
 
 - Byt bilderna i `bilder/` mot originalen (de här är tagna från skärmen, med låg upplösning).
+- Lägg tillbaka logotypen när originalfilen finns (nu står namnet som text).
 - Koppla beställningsformuläret till en tjänst. Det är avstängt nu.
 - Lägg in Swish-numret när Leonor har bekräftat det.
 - Lägg till Facebook-länken (adressen gick inte att läsa från den gamla sidan).
