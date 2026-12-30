@@ -111,8 +111,8 @@ form h3{font-size:30px;margin-bottom:12px}
 .vald{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center;min-height:300px}
 .vald .omslag{background:none;padding:0}.vald .omslag img{max-height:290px}
 .vald h2{font-size:clamp(25px,2.8vw,33px);margin-bottom:10px}.vald p{margin:0}.vald .pris{font-size:40px;margin-top:14px}
-fieldset.tumnaglar{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;margin-top:30px}
-legend{padding:0;margin-bottom:10px;font-weight:600;font-size:15px}
+fieldset.tumnaglar{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;margin-bottom:34px}
+legend{padding:0;margin-bottom:16px;font:30px/1.12 DMSerif,Georgia,serif}
 .tumnaglar label{position:relative;margin:0;text-align:center;font-size:13px;cursor:pointer;display:flex;flex-direction:column;gap:6px}
 .tumnaglar input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
 .tumnaglar img{width:100%;aspect-ratio:5/7;object-fit:contain;background:#e9eee7;border-radius:5px;box-shadow:0 3px 8px #48354833}
