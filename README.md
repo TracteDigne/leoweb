@@ -11,7 +11,7 @@ Kopia av allergiguidenleonor.se som en enkel statisk webbplats, gjord med Leonor
 
 - Byt bilderna i `bilder/` mot originalen (de här är tagna från skärmen, med låg upplösning).
 - Lägg tillbaka logotypen när originalfilen finns (nu står namnet som text).
-- Koppla de två formulären (boka möte och köp bok) till en tjänst. De är avstängda nu.
+- Koppla de två formulären (boka möte och köp bok) till en tjänst. De går att prova men skickar inget än (se skriptet i `index.html`).
 - Lägg in Swish-numret när Leonor har bekräftat det.
 - Lägg till Facebook-länken (adressen gick inte att läsa från den gamla sidan).
 - Ta bort `noindex` i `index.html` när sidan ska publiceras.

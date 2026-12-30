@@ -98,9 +98,42 @@ form h3{font-size:30px;margin-bottom:12px}
 .bok:hover{transform:translateY(-4px);box-shadow:0 12px 28px #48354822}
 .valv,.rund{box-shadow:0 18px 40px #4835481f}
 
+/* böckerna ligger på lila ton så att de gröna omslagen syns */
+[hidden]{display:none!important}
+.lilaton{background:#ebe1eb}
+.omslag{display:grid;place-items:center;background:#f7f3f7;padding:22px}
+.omslag img,.bok .omslag img{width:auto;max-width:100%;height:auto;aspect-ratio:auto;border-radius:2px 5px 5px 2px;box-shadow:-1px 0 0 #48354833,0 2px 4px #48354833,0 14px 26px #4835484d}
+.bok .omslag{height:300px}
+.bok .omslag img{max-height:254px}
+
+.kassa{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);padding:0;overflow:hidden;border-radius:24px;box-shadow:0 24px 60px #48354824}
+.valj{background:var(--dis);padding:clamp(20px,4vw,44px)}
+.vald{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center;min-height:300px}
+.vald .omslag{background:none;padding:0}.vald .omslag img{max-height:290px}
+.vald h2{font-size:clamp(25px,2.8vw,33px);margin-bottom:10px}.vald p{margin:0}.vald .pris{font-size:40px;margin-top:14px}
+fieldset.tumnaglar{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;margin-top:30px}
+legend{padding:0;margin-bottom:10px;font-weight:600;font-size:15px}
+.tumnaglar label{position:relative;margin:0;text-align:center;font-size:13px;cursor:pointer;display:flex;flex-direction:column;gap:6px}
+.tumnaglar input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.tumnaglar img{width:100%;aspect-ratio:5/7;object-fit:contain;background:#e9eee7;border-radius:5px;box-shadow:0 3px 8px #48354833}
+.tumnaglar :checked+img{outline:3px solid var(--plommon);outline-offset:3px}
+.tumnaglar :checked~span{font-weight:600}
+.tumnaglar :focus-visible+img{outline:3px solid var(--mellan);outline-offset:3px}
+.uppgifter{padding:clamp(20px,4vw,44px)}
+.uppgifter .knapp{gap:.3em;min-height:56px;font-size:18px;margin-top:24px}
+form.lila input:not([type=checkbox]),.uppgifter input:not([type=checkbox]),form textarea{border-color:#b9a9b9;border-radius:12px;min-height:52px}
+.kryss input{accent-color:var(--plommon)}
+.fin{font-size:14px;line-height:1.55;margin:16px 0 0}
+.fragor{text-align:center;margin:28px 0 0}
+.klart{padding:clamp(24px,4vw,44px);align-self:center}.klart:focus{outline:none}
+.ar-klar .uppgifter,.ar-klar .tumnaglar{display:none}
+.ar-klar .valj{align-content:center;display:grid}
+form .linje{background:none}
+
 @media(max-width:960px){
  .grupp,.par,.par .grupp{grid-template-columns:minmax(0,1fr);gap:16px}
- .bok{flex-direction:row}.bok img{width:38%;height:auto;align-self:stretch}
+ .bok{flex-direction:row}.bok .omslag{width:38%;flex:none;height:auto;padding:16px}
+ .kassa{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:760px){
  header{position:static;flex-wrap:wrap;gap:4px 10px}
@@ -112,5 +145,11 @@ form h3{font-size:30px;margin-bottom:12px}
  .tva,.tre{grid-template-columns:minmax(0,1fr)}
  .valv{width:min(76%,320px)}
  .bit{width:48%}.ett{left:-4%}.tva2{right:-4%}
+}
+@media(max-width:560px){
+ .bok h3{font-size:18px;hyphens:auto}.bok .omslag{width:36%}.bok div{padding:16px 14px}
+ .vald h2{font-size:21px}
+ .vald{gap:18px;min-height:0}.vald .omslag img{max-height:210px}.vald .pris{font-size:32px}
+ fieldset.tumnaglar{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bok{transition:none}}

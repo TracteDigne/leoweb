@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="description" content="Förenkla och förbättra ditt allergiliv. Böcker, rådgivning och coachning av Leonor Gustavsson.">
-<link rel="stylesheet" href="stil.css?v=e52d33c6">
+<link rel="stylesheet" href="stil.css?v=9e558822">
 </head>
 <body>
 <header>
@@ -33,7 +33,7 @@
     <p>I Lolas kropp bor superspanarna. De skyddar henne från sådant som hon är allergisk mot. Fast ibland blir det ändå fel och då mår Lola jättedåligt.</p>
     <p>Lola tycker det är jobbigt att vara allergisk, men storebror Luka och kaktusen Päronprutt gör henne glad. De får Lola att förstå att hon inte är sina allergier. De är bara en del av henne</p>
     <p class="pris">149 kr <small>* frakt tillkommer</small></p>
-    <a class="knapp" href="#kop" data-p="1">Köp nu</a>
+    <a class="knapp" href="#kop" data-bok="lola">Köp nu</a>
     <h3 class="tyst">Vad andra tycker om boken</h3>
     <blockquote>Nägra sidor är precis som min 6 åring känner. Bla rädslan att testa ny mat. Så fin bok.</blockquote>
     <blockquote>Läste den med dottern härom kvällen. Hon tyckte mycket om den och undrar om det finns en fortsättning?</blockquote>
@@ -72,33 +72,33 @@
       <img class="rund" src="bilder/leonor-tra.jpg" alt="Leonor Gustavsson" width="499" height="398" loading="lazy">
     </div>
     <!-- BOKNING: inte kopplad till någon tjänst ännu. Ta bort "disabled" när den är det. -->
-    <form class="lila" id="boka"><fieldset disabled>
+    <form class="lila" id="boka"><fieldset>
       <h3>Boka ett möte</h3>
       <p>Kontakta mig och ta nästa steg mot att förändra resten av ditt liv.</p>
-      <p class="obs">Provversion: formuläret är inte aktivt ännu.</p>
       <label for="b-namn">Namn *</label><input id="b-namn" name="namn" autocomplete="name" required>
       <label for="b-epost">E-post *</label><input id="b-epost" name="epost" type="email" autocomplete="email" required>
       <label for="b-text">Vad vill du ha hjälp med?</label><textarea id="b-text" name="meddelande" rows="5"></textarea>
       <button class="knapp">Skicka</button>
+      <p class="obs" id="boka-svar" role="status" hidden>Provversion: inget har skickats.</p>
     </fieldset></form>
   </div>
 </div></section>
 
-<section class="gron" id="bocker"><div class="in">
+<section class="lilaton" id="bocker"><div class="in">
   <h2>E-böcker</h2>
   <div class="grupp"><h3>För allergiföräldrar</h3>
-  <a class="bok" href="#kop" data-p="1"><img src="bilder/mitt-liv.jpg" alt="" loading="lazy"><div><h3>Mitt liv som allergiförälder</h3><p>E-boken för dig som vill få stöd och ro i olika faser av att leva med allergier där ditt mående är i centrum.</p><b>219 kr</b></div></a>
-  <a class="bok" href="#kop" data-p="2"><img src="bilder/tillsammans.jpg" alt="" loading="lazy"><div><h3>Allergiföräldrarskapet tillsammans</h3><p>E-bok: Hur blir man ett bra allergiteam som föräldrar? Här får ni tips och stöd på hur ni hittar balans i både ansvar, kunskap och framförallt hur ni stöttar varandra i allergiföräldraskapet.</p><b>219 kr</b></div></a>
-  <a class="bok" href="#kop" data-p="4"><img src="bilder/workbook-foralder.jpg" alt="" loading="lazy"><div><h3>Workbook - Balans i allergilivet allergiförälder</h3><p>E-boken för dig som vill ha praktiska övningar om hur du minskar din egen stress, ångest och oro i relation till allergiföräldraskapet.</p><b>149 kr</b></div></a>
+  <a class="bok" href="#kop" data-bok="mitt-liv"><span class="omslag"><img src="bilder/mitt-liv.jpg" alt="" loading="lazy"></span><div><h3>Mitt liv som allergiförälder</h3><p>E-boken för dig som vill få stöd och ro i olika faser av att leva med allergier där ditt mående är i centrum.</p><b>219 kr</b></div></a>
+  <a class="bok" href="#kop" data-bok="tillsammans"><span class="omslag"><img src="bilder/tillsammans.jpg" alt="" loading="lazy"></span><div><h3>Allergiföräldrarskapet tillsammans</h3><p>E-bok: Hur blir man ett bra allergiteam som föräldrar? Här får ni tips och stöd på hur ni hittar balans i både ansvar, kunskap och framförallt hur ni stöttar varandra i allergiföräldraskapet.</p><b>219 kr</b></div></a>
+  <a class="bok" href="#kop" data-bok="wb-foralder"><span class="omslag"><img src="bilder/workbook-foralder.jpg" alt="" loading="lazy"></span><div><h3>Workbook - Balans i allergilivet allergiförälder</h3><p>E-boken för dig som vill ha praktiska övningar om hur du minskar din egen stress, ångest och oro i relation till allergiföräldraskapet.</p><b>149 kr</b></div></a>
   </div>
   <div class="par">
   <div class="grupp"><h3>För dig med allergi</h3>
-  <a class="bok" href="#kop" data-p="3"><img src="bilder/workbook-allergiker.jpg" alt="" loading="lazy"><div><h3>Workbook - Balans i allergilivet för allergiker</h3><p>E-boken för dig som vill ha praktiska övningar om hur du minskar din egen stress, ångest och oro i relation till dina allergier.</p><b>149 kr</b></div></a>
-  <a class="bok" href="#kop" data-p="6"><img src="bilder/allergispara.jpg" alt="" loading="lazy"><div><h3>Allergispåra</h3><p>E-boken för dig som behöver hjälp att se mönster och förstå reaktioner</p><b>119 kr</b></div></a>
+  <a class="bok" href="#kop" data-bok="wb-allergiker"><span class="omslag"><img src="bilder/workbook-allergiker.jpg" alt="" loading="lazy"></span><div><h3>Workbook - Balans i allergilivet för allergiker</h3><p>E-boken för dig som vill ha praktiska övningar om hur du minskar din egen stress, ångest och oro i relation till dina allergier.</p><b>149 kr</b></div></a>
+  <a class="bok" href="#kop" data-bok="spara"><span class="omslag"><img src="bilder/allergispara.jpg" alt="" loading="lazy"></span><div><h3>Allergispåra</h3><p>E-boken för dig som behöver hjälp att se mönster och förstå reaktioner</p><b>119 kr</b></div></a>
   </div>
   <div class="grupp"><h3>Äta ute och resa</h3>
-  <a class="bok" href="#kop" data-p="7"><img src="bilder/ata-ute.jpg" alt="" loading="lazy"><div><h3>Bli vän med tanken att äta ute</h3><p>E-boken för dig både som förälder eller allergiker som tycker att det är svårt med sociala matsituationer.</p><b>219 kr</b></div></a>
-  <a class="bok" href="#kop" data-p="5"><img src="bilder/resa.jpg" alt="" loading="lazy"><div><h3>Resa med allergi</h3><p>E-boken för dig som vill lära dig och få tips för kommande resa</p><b>129 kr</b></div></a>
+  <a class="bok" href="#kop" data-bok="ute"><span class="omslag"><img src="bilder/ata-ute.jpg" alt="" loading="lazy"></span><div><h3>Bli vän med tanken att äta ute</h3><p>E-boken för dig både som förälder eller allergiker som tycker att det är svårt med sociala matsituationer.</p><b>219 kr</b></div></a>
+  <a class="bok" href="#kop" data-bok="resa"><span class="omslag"><img src="bilder/resa.jpg" alt="" loading="lazy"></span><div><h3>Resa med allergi</h3><p>E-boken för dig som vill lära dig och få tips för kommande resa</p><b>129 kr</b></div></a>
   </div>
   </div>
 </div></section>
@@ -112,40 +112,50 @@
   </div>
 </div></section>
 
-<section class="gron" id="kop"><div class="in tva topp">
-  <div>
-    <h2>Köp bok här:</h2>
-    <!-- SWISH: numret läggs in när Leonor har bekräftat det -->
-    <ol><li>Fyll i formulär nedan.<li>Pris står brevid produktnamn nedan.<li>Swisha (nummer läggs in här) och ange fullständigt namn</ol>
-    <p>*Köpet anses inte gå igenom om inte swish är mottagen. När köp gått igenom skickas ett mejl med konfirmation, därefter skickas bok inom 2-5 arbetsdagar.</p>
-    <p>För övriga frågor kan formuläret också fyllas i.</p>
-    <p><a href="mailto:kontakt@allergiguidenleonor.se">kontakt@allergiguidenleonor.se</a><br><a href="https://instagram.com/allergiguiden/">Instagram: @allergiguiden</a></p>
-  </div>
-  <!-- FORMULÄR: inte kopplat till någon tjänst ännu. Ta bort "disabled" när det är det. -->
-  <form><fieldset disabled>
-    <p class="obs">Provversion: formuläret är inte aktivt ännu.</p>
-    <label for="namn">Namn *</label><input id="namn" name="namn" autocomplete="name" required>
-    <label for="epost">E-post *</label><input id="epost" name="epost" type="email" autocomplete="email" required>
-    <label for="produkt">Välj produkt *</label>
-    <select id="produkt" name="produkt" required>
-      <option value="">--</option>
-      <option>Lola, Päronprutt och superspanarna - 189kr *inkl. frakt</option>
-      <option>Mitt liv som allergiförälder - 219kr</option>
-      <option>Allergiföräldraskapet tillsammans - 219kr</option>
-      <option>Workbook för allergiker - 149 kr</option>
-      <option>Workbook för allergiföräldrar - 149 kr</option>
-      <option>Att resa med allergier - 129 kr</option>
-      <option>Allergispåra - 119 kr</option>
-      <option>Bli vän med att äta ute - 219 kr</option>
-    </select>
-    <p>Jag vill ha barnbok<br><label class="kryss"><input type="checkbox" name="signerad"> Signerad</label></p>
-    <label for="adress">Vid köp av Lola, Päronprutt och superspanarna- ange fullständig adress</label><textarea id="adress" name="adress" rows="4"></textarea>
-    <label class="kryss"><input type="checkbox" name="nyheter"> Ja, jag vill få nyheter om kampanjer.</label>
-    <button class="knapp">Skicka</button>
-  </fieldset></form>
+<section class="gron" id="kop"><div class="in">
+  <!-- BESTÄLLNING: inte kopplad till någon tjänst ännu, se skriptet längst ner. -->
+  <form class="kassa" id="kassa">
+    <div class="valj">
+      <div class="vald" aria-live="polite">
+        <span class="omslag"><img id="vald-bild" src="bilder/lola-bok.jpg" alt=""></span>
+        <div><h2 id="vald-namn">Lola, Päronprutt och superspanarna</h2><p id="vald-typ">Barnbok, inkl. frakt</p><p class="pris" id="vald-pris">189 kr</p></div>
+      </div>
+      <fieldset class="tumnaglar"><legend>Välj bok</legend>
+        <label title="Lola, Päronprutt och superspanarna"><input type="radio" name="produkt" id="v-lola" value="Lola, Päronprutt och superspanarna - 189 kr" data-namn="Lola, Päronprutt och superspanarna" data-pris="189" data-typ="Barnbok, inkl. frakt" data-bild="bilder/lola-bok.jpg" checked aria-label="Lola, Päronprutt och superspanarna, 189 kr"><img src="bilder/lola-bok.jpg" alt=""><span>189 kr</span></label>
+        <label title="Mitt liv som allergiförälder"><input type="radio" name="produkt" id="v-mitt-liv" value="Mitt liv som allergiförälder - 219 kr" data-namn="Mitt liv som allergiförälder" data-pris="219" data-typ="E-bok" data-bild="bilder/mitt-liv.jpg" aria-label="Mitt liv som allergiförälder, 219 kr"><img src="bilder/mitt-liv.jpg" alt=""><span>219 kr</span></label>
+        <label title="Allergiföräldraskapet tillsammans"><input type="radio" name="produkt" id="v-tillsammans" value="Allergiföräldraskapet tillsammans - 219 kr" data-namn="Allergiföräldraskapet tillsammans" data-pris="219" data-typ="E-bok" data-bild="bilder/tillsammans.jpg" aria-label="Allergiföräldraskapet tillsammans, 219 kr"><img src="bilder/tillsammans.jpg" alt=""><span>219 kr</span></label>
+        <label title="Workbook för allergiföräldrar"><input type="radio" name="produkt" id="v-wb-foralder" value="Workbook för allergiföräldrar - 149 kr" data-namn="Workbook för allergiföräldrar" data-pris="149" data-typ="E-bok" data-bild="bilder/workbook-foralder.jpg" aria-label="Workbook för allergiföräldrar, 149 kr"><img src="bilder/workbook-foralder.jpg" alt=""><span>149 kr</span></label>
+        <label title="Workbook för allergiker"><input type="radio" name="produkt" id="v-wb-allergiker" value="Workbook för allergiker - 149 kr" data-namn="Workbook för allergiker" data-pris="149" data-typ="E-bok" data-bild="bilder/workbook-allergiker.jpg" aria-label="Workbook för allergiker, 149 kr"><img src="bilder/workbook-allergiker.jpg" alt=""><span>149 kr</span></label>
+        <label title="Allergispåra"><input type="radio" name="produkt" id="v-spara" value="Allergispåra - 119 kr" data-namn="Allergispåra" data-pris="119" data-typ="E-bok" data-bild="bilder/allergispara.jpg" aria-label="Allergispåra, 119 kr"><img src="bilder/allergispara.jpg" alt=""><span>119 kr</span></label>
+        <label title="Bli vän med tanken att äta ute"><input type="radio" name="produkt" id="v-ute" value="Bli vän med tanken att äta ute - 219 kr" data-namn="Bli vän med tanken att äta ute" data-pris="219" data-typ="E-bok" data-bild="bilder/ata-ute.jpg" aria-label="Bli vän med tanken att äta ute, 219 kr"><img src="bilder/ata-ute.jpg" alt=""><span>219 kr</span></label>
+        <label title="Resa med allergi"><input type="radio" name="produkt" id="v-resa" value="Resa med allergi - 129 kr" data-namn="Resa med allergi" data-pris="129" data-typ="E-bok" data-bild="bilder/resa.jpg" aria-label="Resa med allergi, 129 kr"><img src="bilder/resa.jpg" alt=""><span>129 kr</span></label>
+      </fieldset>
+    </div>
+    <div class="uppgifter">
+      <h3>Dina uppgifter</h3>
+      <label for="namn">Namn</label><input id="namn" name="namn" autocomplete="name" required>
+      <label for="epost">E-post</label><input id="epost" name="epost" type="email" autocomplete="email" required>
+      <div class="barnbok" id="barnbok-falt">
+        <label for="adress">Fullständig adress</label><textarea id="adress" name="adress" rows="3" autocomplete="street-address" required></textarea>
+        <label class="kryss"><input type="checkbox" name="signerad"> Jag vill ha boken signerad</label>
+      </div>
+      <label class="kryss"><input type="checkbox" name="nyheter"> Ja, jag vill få nyheter om kampanjer.</label>
+      <button class="knapp">Köp för <span id="knapp-pris">189</span> kr</button>
+      <p class="fin">Du betalar med Swish. *Köpet anses inte gå igenom om inte swish är mottagen. <a href="#villkor">Allmänna villkor</a></p>
+    </div>
+    <div class="klart" id="klart" tabindex="-1" hidden>
+      <h2>Swisha <span id="klart-pris"></span> kr</h2>
+      <!-- SWISH: numret läggs in när Leonor har bekräftat det -->
+      <p><b>Till:</b> (nummer läggs in här)<br><b>Meddelande:</b> <span id="klart-namn"></span></p>
+      <p>När köp gått igenom skickas ett mejl med konfirmation, därefter skickas bok inom 2-5 arbetsdagar.</p>
+      <p class="obs">Provversion: ingen beställning har skickats.</p>
+      <button type="button" class="knapp linje" id="tillbaka">Tillbaka</button>
+    </div>
+  </form>
+  <p class="fragor">Frågor? <a href="mailto:kontakt@allergiguidenleonor.se">kontakt@allergiguidenleonor.se</a> eller <a href="https://instagram.com/allergiguiden/">Instagram</a></p>
 </div></section>
 
-<section class="villkor"><div class="in">
+<section class="villkor" id="villkor"><div class="in">
   <details><summary>Allmänna villkor</summary>
   <p>Leonor Gustavsson erbjuder tjänster till privatpersoner och företag.</p>
   <h4>Allt material skyddas av upphovsrätten</h4>
@@ -183,8 +193,24 @@
   <p>Copyright © Alla rättigheter förbehållna</p>
 </div></footer>
 <script>
-// Väljer rätt bok i formuläret när man klickar på en bok
-document.querySelectorAll('[data-p]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('produkt').selectedIndex=+a.dataset.p}));
+{
+const $=i=>document.getElementById(i), kassa=$('kassa');
+// Visar den valda boken, priset och rätt fält
+const visa=()=>{
+  const v=kassa.querySelector('[name=produkt]:checked'), d=v.dataset, lola=v.id==='v-lola';
+  $('vald-bild').src=d.bild; $('vald-namn').textContent=d.namn; $('vald-typ').textContent=d.typ;
+  $('vald-pris').textContent=d.pris+' kr'; $('knapp-pris').textContent=$('klart-pris').textContent=d.pris;
+  $('barnbok-falt').hidden=!lola; $('adress').required=lola;
+};
+const steg=klart=>{kassa.classList.toggle('ar-klar',klart); $('klart').hidden=!klart};
+kassa.addEventListener('change',visa);
+document.querySelectorAll('[data-bok]').forEach(a=>a.addEventListener('click',()=>{$('v-'+a.dataset.bok).checked=true; steg(false); visa()}));
+// PROVVERSION: koppla till en tjänst här. Nu skickas ingenting.
+kassa.addEventListener('submit',e=>{e.preventDefault(); $('klart-namn').textContent=$('namn').value; steg(true); $('klart').focus()});
+$('tillbaka').addEventListener('click',()=>steg(false));
+$('boka').addEventListener('submit',e=>{e.preventDefault(); $('boka-svar').hidden=false});
+visa();
+}
 </script>
 </body>
 </html>
